@@ -1,6 +1,6 @@
 body { line-height: 1.55; color: var(--tinta); background: #fbfcfd; }
 
-header { padding: 28px var(--margen) 0; background: #2a93b5; }
+header { padding: 28px var(--margen) 0; background: var(--senal) url(img/fondo.webp) 50% 8% / max(100%, 1100px) auto; }
 .inicio { display: inline-flex; align-items: center; gap: 10px; padding: 8px 18px 6px 10px; border-radius: 12px; background: var(--senal);
   color: var(--blanco); font-weight: 700; text-decoration: none; }
 .inicio img { display: block; margin-top: -2px; }

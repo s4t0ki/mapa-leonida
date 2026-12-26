@@ -2,63 +2,170 @@
 <html lang="es">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Soporte de Mapa Leonida</title>
-<meta name="description" content="Ayuda para usar Mapa Leonida en el iPhone.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Mapa Leonida: todo lo que hay en Leonida, en tu iPhone</title>
+<meta name="description" content="Un mapa de Leonida para iPhone, con 52 categorías, tu progreso y una guía. Gratis y sin anuncios. Próximamente en la App Store.">
 <meta name="theme-color" content="#005b8f">
 <link rel="icon" href="img/pin-flamingo.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Overpass:wght@500;700;800&display=swap">
 <link rel="stylesheet" href="estilos.css">
-<link rel="stylesheet" href="paginas.css">
+<link rel="stylesheet" href="portada.css">
 </head>
 <body>
-<header>
-  <a class="inicio" href="soporte.html"><img src="img/pin-flamingo.svg" alt="" width="32" height="32">Mapa Leonida</a>
-  <div class="senal">
-    <h1>Soporte</h1>
-    <p>Cómo usar la app y qué hacer si algo falla.</p>
+<main class="viaje">
+  <div class="mapa" aria-hidden="true">
+    <div class="tira">
+      <picture><source media="(max-width: 700px)" srcset="img/fondo-movil.webp"><img src="img/fondo.webp" alt=""></picture>
+      <img class="pegatina" src="img/pin-meteorite.svg" alt="" style="--x:523.8;--y:372.8">
+      <img class="pegatina" src="img/pin-hoop.svg" alt="" style="--x:539.4;--y:437.2">
+      <img class="pegatina" src="img/pin-stunt.svg" alt="" style="--x:514.1;--y:440.8">
+      <img class="pegatina" src="img/pin-drone.svg" alt="" style="--x:554.6;--y:441.8">
+      <img class="pegatina" src="img/pin-easteregg.svg" alt="" style="--x:564.6;--y:454.4">
+      <img class="pegatina" src="img/pin-arcade.svg" alt="" style="--x:500.2;--y:455.3">
+      <img class="pegatina" src="img/pin-bridge.svg" alt="" style="--x:482.9;--y:456.2">
+      <img class="pegatina" src="img/pin-helipad.svg" alt="" style="--x:496.0;--y:494.4">
+      <img class="pegatina" src="img/pin-scoop.svg" alt="" style="--x:554.5;--y:494.9">
+      <img class="pegatina" src="img/pin-scoop.svg" alt="" style="--x:449.3;--y:501.3">
+      <img class="pegatina" src="img/pin-bus.svg" alt="" style="--x:497.5;--y:518.2">
+      <img class="pegatina" src="img/pin-bus.svg" alt="" style="--x:474.9;--y:518.4">
+      <img class="pegatina" src="img/pin-knife.svg" alt="" style="--x:568.0;--y:519.3">
+      <img class="pegatina" src="img/pin-bridge.svg" alt="" style="--x:490.6;--y:565.2">
+      <img class="pegatina" src="img/pin-doubloon.svg" alt="" style="--x:546.9;--y:577.4">
+      <img class="pegatina" src="img/pin-meteorite.svg" alt="" style="--x:566.9;--y:584.4">
+      <img class="pegatina" src="img/pin-food.svg" alt="" style="--x:456.9;--y:590.0">
+      <img class="pegatina" src="img/pin-stunt.svg" alt="" style="--x:454.0;--y:638.1">
+      <img class="pegatina" src="img/pin-easteregg.svg" alt="" style="--x:474.9;--y:653.9">
+      <img class="pegatina" src="img/pin-flamingo.svg" alt="" style="--x:460.8;--y:663.7">
+      <img class="pegatina" src="img/pin-food.svg" alt="" style="--x:449.5;--y:678.8">
+      <img class="pegatina" src="img/pin-fishing.svg" alt="" style="--x:458.3;--y:706.2">
+    </div>
   </div>
-</header>
-<main>
-  <section>
-    <h2>¿Cómo marco algo como encontrado?</h2>
-    <p>Toca su icono en el mapa y pulsa «Marcar como encontrado». Si te equivocas, vuelve a tocar el mismo botón.</p>
+
+  <section class="portada">
+    <div class="senal">
+      <p class="salida">Gratis y sin anuncios</p>
+      <h1>Mapa Leonida</h1>
+      <p>Todo lo que hay en Leonida, en tu iPhone.</p>
+      <p class="pronto">Próximamente en la App Store</p>
+    </div>
+    <div class="movil"><img src="img/pantalla-mapa.webp" width="720" height="1565" alt="El mapa en un iPhone: la ciudad, la bahía y los iconos de lo que hay en cada sitio."></div>
   </section>
-  <section>
-    <h2>¿Cómo veo solo algunas cosas en el mapa?</h2>
-    <p>Sube el panel de abajo y toca los círculos de las categorías que quieras ver. «Mostrar todo» las pone todas otra vez. En Ajustes, «Ocultar encontrados» quita del mapa lo que ya has marcado.</p>
+
+  <section class="categorias" aria-labelledby="t-categorias">
+    <div class="senal">
+      <header>
+        <h2 id="t-categorias">52 categorías</h2>
+        <p class="nombre" aria-hidden="true">Toca un icono para saber qué es</p>
+      </header>
+      <div class="iconos">
+        <button aria-label="Flamencos"><img src="img/pin-flamingo.svg" alt=""></button>
+        <button aria-label="Cartas coleccionables"><img src="img/pin-card.svg" alt=""></button>
+        <button aria-label="Contenedores de SCOOP"><img src="img/pin-scoop.svg" alt=""></button>
+        <button aria-label="Escaneos de WAiNK"><img src="img/pin-waink.svg" alt=""></button>
+        <button aria-label="Revistas, libros y cómics"><img src="img/pin-magazine.svg" alt=""></button>
+        <button aria-label="Lugares de meditación"><img src="img/pin-meditation.svg" alt=""></button>
+        <button aria-label="Hallazgos submarinos"><img src="img/pin-underwater.svg" alt=""></button>
+        <button aria-label="Listas de reproducción únicas"><img src="img/pin-playlist.svg" alt=""></button>
+        <button aria-label="Canastas de baloncesto"><img src="img/pin-hoop.svg" alt=""></button>
+        <button aria-label="Mazos objetivo de Bret"><img src="img/pin-bret.svg" alt=""></button>
+        <button aria-label="Acrobacias y saltos acrobáticos"><img src="img/pin-stunt.svg" alt=""></button>
+        <button aria-label="Carreras"><img src="img/pin-race.svg" alt=""></button>
+        <button aria-label="Contrarreloj con dron"><img src="img/pin-drone.svg" alt=""></button>
+        <button aria-label="Galerías de tiro"><img src="img/pin-range.svg" alt=""></button>
+        <button aria-label="Videojuegos, billar y minigolf"><img src="img/pin-arcade.svg" alt=""></button>
+        <button aria-label="Operaciones de bandas"><img src="img/pin-gang.svg" alt=""></button>
+        <button aria-label="Bancos y cámaras acorazadas"><img src="img/pin-bank.svg" alt=""></button>
+        <button aria-label="Smash ’n’ Grab"><img src="img/pin-smash.svg" alt=""></button>
+        <button aria-label="Tiendas para atracar"><img src="img/pin-store.svg" alt=""></button>
+        <button aria-label="Perista y Pay n Spray"><img src="img/pin-fence.svg" alt=""></button>
+        <button aria-label="Laboratorios de Kitty Litter"><img src="img/pin-kittylab.svg" alt=""></button>
+        <button aria-label="Cajas de botín amarillas"><img src="img/pin-loot.svg" alt=""></button>
+        <button aria-label="Doblones"><img src="img/pin-doubloon.svg" alt=""></button>
+        <button aria-label="Relojes de lujo"><img src="img/pin-watch.svg" alt=""></button>
+        <button aria-label="Ropa para recoger"><img src="img/pin-clothing.svg" alt=""></button>
+        <button aria-label="Secretos y huevos de Pascua"><img src="img/pin-easteregg.svg" alt=""></button>
+        <button aria-label="Otros"><img src="img/pin-other.svg" alt=""></button>
+        <button aria-label="Paquetes ocultos"><img src="img/pin-package.svg" alt=""></button>
+        <button aria-label="Meteoritos"><img src="img/pin-meteorite.svg" alt=""></button>
+        <button aria-label="Tesoros"><img src="img/pin-treasure.svg" alt=""></button>
+        <button aria-label="Mensajes en botella"><img src="img/pin-bottle.svg" alt=""></button>
+        <button aria-label="Intercambios de libros"><img src="img/pin-bookswap.svg" alt=""></button>
+        <button aria-label="Murales de 1010"><img src="img/pin-mural.svg" alt=""></button>
+        <button aria-label="Arte urbano de Ahol"><img src="img/pin-streetart.svg" alt=""></button>
+        <button aria-label="Vehículos destacados"><img src="img/pin-vehicle.svg" alt=""></button>
+        <button aria-label="Bajo el puente"><img src="img/pin-bridge.svg" alt=""></button>
+        <button aria-label="Vuelos de canto"><img src="img/pin-knife.svg" alt=""></button>
+        <button aria-label="Saltos BASE y paracaidismo"><img src="img/pin-basejump.svg" alt=""></button>
+        <button aria-label="Zonas de pesca"><img src="img/pin-fishing.svg" alt=""></button>
+        <button aria-label="Caza"><img src="img/pin-hunting.svg" alt=""></button>
+        <button aria-label="Eventos aleatorios"><img src="img/pin-event.svg" alt=""></button>
+        <button aria-label="Cajas fuertes"><img src="img/pin-safe.svg" alt=""></button>
+        <button aria-label="Cajeros remolcables"><img src="img/pin-towatm.svg" alt=""></button>
+        <button aria-label="Préstamos rápidos"><img src="img/pin-payday.svg" alt=""></button>
+        <button aria-label="Armas para recoger"><img src="img/pin-weapon.svg" alt=""></button>
+        <button aria-label="Refugios"><img src="img/pin-safehouse.svg" alt=""></button>
+        <button aria-label="Tiendas y servicios"><img src="img/pin-clothes.svg" alt=""></button>
+        <button aria-label="Comida, bares y clubes"><img src="img/pin-food.svg" alt=""></button>
+        <button aria-label="Transporte"><img src="img/pin-bus.svg" alt=""></button>
+        <button aria-label="Policía, hospitales y administración"><img src="img/pin-police.svg" alt=""></button>
+        <button aria-label="Ocio y deporte"><img src="img/pin-gym.svg" alt=""></button>
+        <button aria-label="Edificios y monumentos"><img src="img/pin-building.svg" alt=""></button>
+      </div>
+    </div>
   </section>
-  <section>
-    <h2>¿Cómo añado un punto mío?</h2>
-    <p>Mantén el dedo sobre el mapa, en el sitio que quieras.</p>
+
+  <section class="abierto" aria-labelledby="t-duo">
+    <div class="movil duo"><img src="img/pantalla-duo.webp" width="1900" height="1337" loading="lazy" alt="Un iPhone Duo abierto, de noche: el mapa a la izquierda y la lista de categorías a la derecha."></div>
+    <div class="senal">
+      <h2 id="t-duo">Aprovecha el iPhone Duo</h2>
+      <p>Ábrelo y tendrás el mapa a un lado y la lista al otro.</p>
+    </div>
   </section>
-  <section>
-    <h2>¿Funciona sin conexión?</h2>
-    <p>El mapa, los lugares, tu progreso y la guía, sí. Las fotos necesitan internet la primera vez. Después suelen quedarse guardadas en el iPhone.</p>
+
+  <section class="falta" aria-label="Progreso y guía">
+    <div class="senal">
+      <h2>Mira lo que te falta</h2>
+      <p>Marca lo que encuentres y verás cuánto llevas de cada cosa.</p>
+    </div>
+    <div class="movil"><img src="img/pantalla-progreso.webp" width="640" height="1391" loading="lazy" alt="Pantalla «Lo que te falta», con una barra de progreso por categoría."></div>
+    <div class="movil"><img src="img/pantalla-guia.webp" width="640" height="1391" loading="lazy" alt="Pantalla «Guía»: categorías, vehículos, armas, misiones, desafíos, trofeos y trucos."></div>
+    <div class="senal">
+      <h2>Con guía incluida</h2>
+      <p>Vehículos, armas, misiones y trofeos. Los spoilers, tapados hasta que tú quieras.</p>
+    </div>
   </section>
-  <section>
-    <h2>¿Cómo paso mi progreso a otro iPhone?</h2>
-    <p>En Ajustes, pulsa «Guardar una copia». Lleva ese archivo al otro iPhone y ábrelo allí desde Ajustes, con «Recuperar una copia». Se suma a lo que ya tengas, sin borrar nada.</p>
-  </section>
-  <section>
-    <h2>No quiero spoilers</h2>
-    <p>Vienen tapados. Si los quieres ver, activa «Mostrar spoilers» en Ajustes.</p>
-  </section>
-  <section>
-    <h2>¿Qué iPhone necesito?</h2>
-    <p>Uno con iOS 27 o posterior.</p>
-  </section>
-  <section>
-    <h2>Contacto</h2>
-    <p>Muy pronto habrá aquí un correo para avisar de fallos o de sitios que falten.</p>
+
+  <section class="cierre" aria-labelledby="t-cierre">
+    <img class="flamenco" src="img/pin-flamingo.svg" alt="" loading="lazy">
+    <div class="senal">
+      <h2 id="t-cierre">Nos vemos en Leonida</h2>
+      <p class="pronto">Próximamente en la App Store</p>
+    </div>
   </section>
 </main>
+
 <footer>
+  <p>Mapa Leonida es una app hecha por fans. No es oficial ni tiene relación con Rockstar Games ni con Take-Two Interactive. Grand Theft Auto es una marca de sus propietarios.</p>
+  <ul>
+    <li>Mapa y lugares: <a href="https://github.com/fbritoferreira/gta6">Open GTA 6 Map</a>, con licencia <a href="https://creativecommons.org/licenses/by/4.0/deed.es">CC BY 4.0</a>. Cambios: datos elegidos y traducidos, imágenes recortadas y paso del día a la noche.</li>
+    <li>Zonas y contraste: <a href="https://gta6help.com">GTA6Help</a> (<a href="https://creativecommons.org/licenses/by/4.0/deed.es">CC BY 4.0</a>) y <a href="https://jeanropke.github.io/GTAVIMap/">GTAVIMap</a>, de jeanropke.</li>
+    <li>Guía: <a href="https://gtatown.com">Source: gtatown.com</a></li>
+    <li>Iconos: propios, con símbolos de <a href="https://pictogrammers.com/library/mdi/">Material Design Icons</a> (<a href="https://www.apache.org/licenses/LICENSE-2.0">Apache 2.0</a>) y de <a href="https://game-icons.net">game-icons.net</a> (<a href="https://creativecommons.org/licenses/by/3.0/deed.es">CC BY 3.0</a>): flamenco de Delapouite, ciervo de Caro Asercion y pasamontañas de Skoll. Cambian el tamaño, el color y el contorno.</li>
+  </ul>
   <nav aria-label="Páginas"><a href="soporte.html">Soporte</a><a href="privacidad.html">Privacidad</a></nav>
-  <p>Mapa Leonida es una app hecha por fans. No es oficial ni tiene relación con Rockstar Games ni con Take-Two Interactive.</p>
-  <p>El flamenco es de Delapouite, de <a href="https://game-icons.net">game-icons.net</a> (<a href="https://creativecommons.org/licenses/by/3.0/deed.es">CC BY 3.0</a>), con el tamaño, el color y el contorno cambiados.</p>
 </footer>
+
+<script>
+const nombre = document.querySelector(".nombre")
+for (const boton of document.querySelectorAll(".iconos button")) {
+  boton.onpointerenter = boton.onfocus = boton.onclick = () => {
+    document.querySelector(".elegido")?.classList.remove("elegido")
+    boton.classList.add("elegido")
+    nombre.textContent = boton.ariaLabel
+  }
+}
+</script>
 </body>
 </html>
