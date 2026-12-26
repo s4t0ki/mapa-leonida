@@ -1,0 +1,11 @@
+:root {
+  --senal: #005b8f; --blanco: #fff; --amarillo: #f6c662; --tinta: #10283a; --noche: #0a1730;
+  --margen: clamp(16px, 5vw, 72px);
+}
+* { box-sizing: border-box; margin: 0; }
+html { background: var(--noche); -webkit-text-size-adjust: 100%; }
+body { font: 500 1.125rem Overpass, "Helvetica Neue", Arial, sans-serif; }
+a { color: inherit; text-underline-offset: .2em; }
+:focus-visible { outline: 3px solid var(--amarillo); outline-offset: 3px; }
+.senal { position: relative; background: var(--senal); color: var(--blanco); border-radius: 20px;
+  box-shadow: inset 0 0 0 5px var(--senal), inset 0 0 0 9px var(--blanco), 0 14px 34px #0a173059; }
