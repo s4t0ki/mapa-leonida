@@ -17,5 +17,6 @@ footer { padding: 36px var(--margen) 48px; background: var(--noche); color: #c3c
 footer > * { max-width: 720px; margin-inline: auto; }
 nav { display: flex; flex-wrap: wrap; gap: 4px 24px; margin-bottom: 12px; }
 nav a { padding: 10px 0; }
+[aria-current] { color: var(--blanco); font-weight: 700; text-decoration: none; }
 footer p + p { margin-top: 8px; }
 @media (max-width: 700px) { .senal { margin-top: 48px; padding: 28px 26px 22px; border-radius: 18px; } }
